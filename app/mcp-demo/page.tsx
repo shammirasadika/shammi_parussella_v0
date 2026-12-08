@@ -3,7 +3,7 @@
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { Terminal, Zap, Database, MessageSquare, CheckCircle2, Code2 } from "lucide-react"
+import { Terminal, Zap, Database, MessageSquare, CircleDot, Code2 } from "lucide-react"
 import Link from "next/link"
 import { useState } from "react"
 
@@ -12,7 +12,7 @@ const mcpServers = [
     name: "Rolldice MCP Server",
     description: "Simple random number generation demonstrating MCP pattern",
     tools: ["rolldice"],
-    status: "connected",
+    status: "example configuration",
     url: "https://rolldice-mcpserver-theta.vercel.app/api/mcp",
     type: "http",
   },
@@ -20,7 +20,7 @@ const mcpServers = [
     name: "Person App MCP Server",
     description: "CRUD operations for person management",
     tools: ["create_person", "read_person", "update_person", "delete_person"],
-    status: "connected",
+    status: "example configuration",
     url: "https://person-search-neon.vercel.app/api/mcp",
     type: "http",
   },
@@ -28,7 +28,7 @@ const mcpServers = [
     name: "Digital Twin MCP Server",
     description: "RAG-powered AI assistant for interview preparation",
     tools: ["query_profile", "get_experience", "search_knowledge", "conversation_context"],
-    status: "connected",
+    status: "example configuration",
     url: "https://digital-twin-vert-nu.vercel.app/api/mcp",
     type: "http",
   },
@@ -65,7 +65,7 @@ export default function MCPIntegrationPage() {
       }, null, 2),
     }
     
-    setToolOutput(outputs[tool] || JSON.stringify({ result: "Tool executed successfully" }, null, 2))
+    setToolOutput(outputs[tool] || JSON.stringify({ result: `Sample response for ${tool} (simulated)` }, null, 2))
     setIsExecuting(false)
   }
 
@@ -83,7 +83,7 @@ export default function MCPIntegrationPage() {
             </span>
           </h1>
           <p className="text-lg text-muted-foreground">
-            Model Context Protocol tool calling demonstrations and integrations
+            Model Context Protocol patterns, tool-calling examples, and client-server architecture
           </p>
         </div>
       </section>
@@ -124,8 +124,8 @@ export default function MCPIntegrationPage() {
           </CardContent>
         </Card>
 
-        {/* Connected MCP Servers */}
-        <h2 className="text-3xl font-bold mb-6 text-cyan-400">Connected MCP Servers</h2>
+        {/* Example MCP Server Configurations */}
+        <h2 className="text-3xl font-bold mb-6 text-cyan-400">Example MCP Server Configurations</h2>
         <div className="grid md:grid-cols-3 gap-6 mb-12">
           {mcpServers.map((server, index) => (
             <Card
@@ -140,8 +140,8 @@ export default function MCPIntegrationPage() {
               <CardHeader>
                 <div className="flex items-start justify-between mb-2">
                   <CardTitle className="text-lg">{server.name}</CardTitle>
-                  <Badge variant="outline" className="bg-green-500/20 text-green-400 border-green-500/30">
-                    <CheckCircle2 className="w-3 h-3 mr-1" />
+                  <Badge variant="outline" className="bg-cyan-500/10 text-cyan-300 border-cyan-500/30">
+                    <CircleDot className="w-3 h-3 mr-1" />
                     {server.status}
                   </Badge>
                 </div>
@@ -150,7 +150,7 @@ export default function MCPIntegrationPage() {
               <CardContent>
                 <div className="space-y-2">
                   <div className="text-xs text-muted-foreground">
-                    {server.tools.length} tools available
+                    {server.tools.length} example tools listed
                   </div>
                   {server.url && (
                     <>
@@ -179,17 +179,17 @@ export default function MCPIntegrationPage() {
           <CardHeader>
             <CardTitle className="text-2xl flex items-center gap-2">
               <Terminal className="w-6 h-6 text-cyan-400" />
-              Interactive Tool Calling Demo
+              Simulated Tool Calling Demo
             </CardTitle>
             <CardDescription>
-              Test MCP tools from {mcpServers[selectedServer].name}
+              Preview sample tool output for {mcpServers[selectedServer].name}
             </CardDescription>
           </CardHeader>
           <CardContent>
             <div className="grid lg:grid-cols-2 gap-6">
               {/* Tools List */}
               <div>
-                <h4 className="font-semibold mb-4 text-foreground">Available Tools:</h4>
+                <h4 className="font-semibold mb-4 text-foreground">Example Tools:</h4>
                 <div className="space-y-2">
                   {mcpServers[selectedServer].tools.map((tool) => (
                     <Button
@@ -369,8 +369,10 @@ export default function MCPIntegrationPage() {
         {/* Implementation Examples */}
         <Card className="mt-12 border-border/40">
           <CardHeader>
-            <CardTitle className="text-2xl">Implementation Examples</CardTitle>
-            <CardDescription>Real-world MCP integrations in this portfolio</CardDescription>
+            <CardTitle className="text-2xl">MCP Protocol Examples</CardTitle>
+            <CardDescription>
+              Example configurations and JSON-RPC payloads; displayed tool responses are illustrative.
+            </CardDescription>
           </CardHeader>
           <CardContent>
             <div className="space-y-6">

@@ -11,7 +11,7 @@ const navItems = [
   { name: "Experience", href: "#experience" },
   { name: "Work / Resume", href: "/work" },
   { name: "Projects", href: "#projects" },
-  { name: "AI & MCP", href: "/ai-mcp" },
+  { name: "Agentic AI", href: "/ai-mcp" },
   { name: "Skills", href: "#skills" },
   { name: "Education", href: "#education" },
   { name: "Contact", href: "#get-in-touch" },
