@@ -8,38 +8,34 @@ export default function About() {
           </h2>
           <div className="space-y-6">
             <p className="text-foreground/90 leading-relaxed text-base md:text-lg">
-              I'm a passionate full-stack developer specializing in{" "}
-              <span className="text-white font-semibold">.NET technologies</span>,{" "}
-              <span className="text-white font-semibold">cloud solutions</span>, and{" "}
-              <span className="text-white font-semibold">modern web development</span>. With
-              expertise in both backend and frontend technologies, I create scalable, efficient solutions that drive
-              business success.
+              I'm an AI software engineer specializing in{" "}
+              <span className="text-white font-semibold">Generative AI</span>,{" "}
+              <span className="text-white font-semibold">Agentic AI</span>,{" "}
+              <span className="text-white font-semibold">RAG</span>, and{" "}
+              <span className="text-white font-semibold">full-stack cloud development</span>. I build intelligent,
+              production-ready systems that combine enterprise software engineering with modern AI orchestration.
             </p>
             <p className="text-foreground/90 leading-relaxed text-base md:text-lg">
-              Currently pursuing a{" "}
+              I am completing my{" "}
               <span className="text-white font-semibold">
                 Master's in Data Analytics and AI
               </span>{" "}
-              at the University of Tasmania, I'm expanding my expertise to include cutting-edge technologies in
-              artificial intelligence and data science.
+              at the University of Tasmania, strengthening my expertise in data analytics and artificial intelligence.
             </p>
             <p className="text-foreground/90 leading-relaxed text-base md:text-lg">
-              My professional journey spans over{" "}
-              <span className="text-white font-semibold">4 years</span> working at four different companies as a{" "}
-              <span className="text-white font-semibold">.NET Consultant</span>,
-              where I've had the privilege of architecting enterprise-level applications, mentoring development teams,
-              and delivering innovative solutions across diverse industries. I specialize in building robust APIs,
-              microservices architectures, and cloud-native applications using{" "}
-              <span className="text-white font-semibold">Azure</span> and modern DevOps practices.
+              With <span className="text-white font-semibold">5+ years of professional experience</span>, I have
+              delivered enterprise applications, database solutions, APIs, microservices, event-driven workflows,
+              and cloud-native systems across multiple organizations. I have hands-on experience with{" "}
+              <span className="text-white font-semibold">Microsoft Azure, distributed architectures, LangChain,
+              LangGraph, vector databases, and multi-agent orchestration</span>.
             </p>
             <p className="text-foreground/90 leading-relaxed text-base md:text-lg">
-              Beyond my technical expertise, I'm deeply passionate about{" "}
-              <span className="text-white font-semibold">knowledge sharing</span> and{" "}
-              <span className="text-white font-semibold">continuous learning</span>. As a{" "}
-              <span className="text-white font-semibold">Microsoft Certified Azure Developer</span>, 
-              I stay at the forefront of emerging technologies, constantly exploring new frameworks, tools, 
-              and methodologies to solve complex problems. I believe in writing clean, maintainable code that 
-              not only meets business requirements but also sets the foundation for future growth and scalability.
+              I care about{" "}
+              <span className="text-white font-semibold">clean architecture</span>,{" "}
+              <span className="text-white font-semibold">technical leadership</span>,{" "}
+              <span className="text-white font-semibold">AI observability and guardrails</span>, and{" "}
+              <span className="text-white font-semibold">continuous learning</span>. My goal is to turn complex
+              requirements into reliable, maintainable, and measurable solutions.
             </p>
             <p className="text-foreground/90 leading-relaxed text-base md:text-lg">
               When I'm not coding, you'll find me exploring the latest developments in{" "}

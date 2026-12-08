@@ -6,6 +6,19 @@ import { Badge } from "@/components/ui/badge"
 
 const experiences = [
   {
+    title: "Agentic AI Developer",
+    company: "Ausbiz Consulting",
+    companyUrl: "#",
+    period: "September 2025 - May 2026",
+    description: [
+      "Collaborated with cross-functional teams to deliver AI and software requirements in Agile environments",
+      "Implemented RAG-powered features with Python and Next.js",
+      "Supported frontend and backend development using Python, Node.js, and Next.js",
+      "Supported CI/CD pipelines and application deployment processes",
+    ],
+    technologies: ["Python", "Next.js", "Node.js", "PostgreSQL", "RAG", "LLM", "GitHub Copilot", "Claude"],
+  },
+  {
     title: "Technical Consultant/Software Engineer",
     company: "CONIFS Global (Pvt) Ltd",
     companyUrl: "https://www.conifs.com",
@@ -13,23 +26,24 @@ const experiences = [
     description: [
       "Designed and managed database architectures, including schema creation, data modeling, and defining relationships to support scalable application development",
       "Developed and optimized complex T-SQL queries to improve performance and ensure efficient data retrieval and processing",
+      "Implemented Azure Functions, Logic Apps, and Event Grid workflows, improving automation efficiency by 40%",
       "Collaborated closely with cross-functional teams to analyze technical requirements and deliver tailored software solutions",
       "Conducted user training and technical knowledge-transfer sessions covering software usage, system workflows, and essential troubleshooting",
     ],
-    technologies: [".NET Core", "Azure DB", "ASP.NET", "Azure Functions", "React Native", "MS SQL", "Azure DevOps"],
+    technologies: [".NET Core", "Azure SQL", "ASP.NET", "Azure Functions", "Logic Apps", "Event Grid", "React Native", "MS SQL", "Azure DevOps"],
   },
   {
     title: "Software Engineer",
     company: "Acentura (Pvt) Ltd",
     companyUrl: "https://www.acentura.com",
-    period: "April 2022 - May 2023",
+    period: "April 2022 - April 2023",
     description: [
       "Collaborated with cross-functional teams to enhance existing applications and contribute to the design and development of new software solutions",
       "Developed standard operating procedures (SOPs) and researched emerging technologies to support continuous improvement and modernization initiatives",
       "Contributed to the end-to-end development of new software products from concept to deployment",
-      "Developed optimized T-SQL stored procedures, queries, and database logic supporting business workflows",
+      "Developed optimized T-SQL stored procedures and queries, reducing execution time by approximately 30%",
     ],
-    technologies: [".NET Core", "REST API", "MS SQL", "ASP.NET"],
+    technologies: [".NET Core", "MAUI", "REST API", "MS SQL", "SQLite", "EF", "jQuery", "JavaScript"],
   },
   {
     title: "Associate Software Engineer",
@@ -37,7 +51,7 @@ const experiences = [
     companyUrl: "https://www.dms.lk",
     period: "February 2021 - April 2022",
     description: [
-      "Contributed to the end-to-end development of new software products from concept to deployment",
+      "Developed and enhanced enterprise applications in cross-functional teams",
       "Developed optimized T-SQL stored procedures, queries, and database logic supporting business workflows",
       "Investigated, diagnosed, and resolved complex database-related issues to improve system reliability and performance",
     ],
@@ -47,7 +61,7 @@ const experiences = [
     title: "Trainee Software Engineer",
     company: "Flexiv Micro System (Pvt) Ltd",
     companyUrl: "#",
-    period: "December 2019 - February 2021",
+    period: "December 2019 - September 2020",
     description: [
       "Developed program components and features under the guidance of senior engineers",
       "Created SQL functions and stored procedures to support backend data processing",
@@ -133,7 +147,7 @@ export default function Experience() {
               Experience
             </h2>
             <p className="text-white/70 text-base max-w-2xl mx-auto">
-              4+ years of professional software development experience
+              5+ years of enterprise software and AI development experience
             </p>
           </div>
           

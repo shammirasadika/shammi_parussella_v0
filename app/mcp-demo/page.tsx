@@ -59,7 +59,7 @@ export default function MCPIntegrationPage() {
         createdAt: new Date().toISOString()
       }, null, 2),
       "query_profile": JSON.stringify({
-        response: "I have 4+ years of experience in .NET development, with expertise in C#, ASP.NET Core, and Azure. Currently pursuing a Master's in AI at the University of Tasmania.",
+        response: "I have 5+ years of experience across .NET, full-stack engineering, Azure, RAG, and Agentic AI. I am completing a Master of Science in Information Technology with a specialization in Data Analytics and Artificial Intelligence at the University of Tasmania.",
         sources: ["experience.md", "profile.md"],
         confidence: 0.95
       }, null, 2),
@@ -457,7 +457,7 @@ POST https://digital-twin-vert-nu.vercel.app/api/mcp
   "result": {
     "content": [{
       "type": "text",
-      "text": "I have 4+ years of .NET development experience..."
+      "text": "I have 5+ years of software engineering experience, including .NET, cloud development, RAG, and Agentic AI..."
     }],
     "metadata": {
       "sources": ["experience.md", "skills.md"],

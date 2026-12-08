@@ -5,34 +5,34 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 
 const skillCategories = [
   {
-    title: "Backend Development",
+    title: "AI & Agentic AI",
     color: "primary",
-    skills: [".NET Framework", ".NET Core", "C#", "ASP.NET MVC", "ASP.NET Core", "Entity Framework", "LINQ", "RESTful APIs", "Python", "Laravel", "PHP"],
+    skills: ["Generative AI", "Agentic AI", "RAG", "LLM APIs", "LangChain", "LangGraph", "Semantic Kernel", "MCP", "A2A", "HITL", "Prompt Engineering", "Agent Memory", "LangSmith", "RAGAS"],
+  },
+  {
+    title: "Backend Development",
+    color: "accent",
+    skills: [".NET Core", "ASP.NET Core", "C#", "EF Core", "ADO.NET", "LINQ", "REST APIs", "GraphQL", "Python", "FastAPI", "Node.js", "Microservices", "JWT", "OAuth 2.0"],
   },
   {
     title: "Frontend Development",
-    color: "accent",
-    skills: ["React", "Next.js", "Angular", "HTML5", "CSS3", "JavaScript", "TypeScript", "jQuery", "React Native"],
-  },
-  {
-    title: "Database & Cloud",
     color: "chart-3",
-    skills: ["MS SQL Server", "MySQL", "PostgreSQL", "MongoDB", "T-SQL", "Azure DB", "Neon DB", "Azure Functions", "Azure Logic Apps", "Microsoft Azure", "Google Cloud", "Vercel"],
+    skills: ["React", "Next.js", "Angular", "Blazor", "JavaScript", "TypeScript", "React Native", "HTML", "CSS", "Tailwind CSS", "Redux"],
   },
   {
-    title: "Tools & Practices",
+    title: "Cloud & DevOps",
     color: "chart-4",
-    skills: ["Visual Studio", "Git", "Azure DevOps", "Unit Testing", "TDD", "NUnit", "xUnit"],
+    skills: ["Microsoft Azure", "Azure OpenAI", "AI Foundry", "AWS", "GCP", "Azure Functions", "Logic Apps", "Event Grid", "Docker", "Terraform", "Azure DevOps", "CI/CD", "GitHub", "Vercel"],
   },
   {
-    title: "AI & ML Technologies",
+    title: "Data & Databases",
     color: "chart-5",
-    skills: ["OpenAI", "Groq", "RAG (Retrieval-Augmented Generation)", "LLM Integration", "Natural Language Processing (NLP)"],
+    skills: ["MS SQL Server", "PostgreSQL", "MongoDB", "MySQL", "Oracle", "Redis", "ChromaDB", "Vector Databases", "Embeddings", "Hybrid Search", "Query Optimization"],
   },
   {
-    title: "Other Technologies",
+    title: "Engineering Practices",
     color: "chart-2",
-    skills: ["Windows Service", "Azure Storage", "Azure Event Grid", "List & Label"],
+    skills: ["Clean Architecture", "SOLID", "TDD", "NUnit", "xUnit", "Agile", "System Design", "Code Reviews", "Technical Leadership", "Stakeholder Communication"],
   },
   {
     title: "Soft Skills",

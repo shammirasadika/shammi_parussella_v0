@@ -182,7 +182,7 @@ export default function Contact() {
 
                       <Button asChild variant="outline" className="w-full justify-start bg-transparent" size="default">
                         <a
-                          href="https://www.linkedin.com/in/shammi-parussella-301603197"
+                          href="https://www.linkedin.com/in/shammi-parussella"
                           target="_blank"
                           rel="noopener noreferrer"
                         >
@@ -205,7 +205,7 @@ export default function Contact() {
           </Card>
 
           <div className="mt-12 text-center text-sm text-muted-foreground">
-            <p>© 2025 Shammi Parussella. Built with Next.js and Tailwind CSS.</p>
+            <p>© 2026 Shammi Parussella. Built with Next.js and Tailwind CSS.</p>
           </div>
         </div>
       </div>

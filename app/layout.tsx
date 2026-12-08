@@ -7,8 +7,8 @@ import "./globals.css"
 import { Suspense } from "react"
 
 export const metadata: Metadata = {
-  title: "Shammi Parussella - Full Stack Developer",
-  description: "Portfolio of Shammi Parussella - .NET & Full Stack Developer with 4+ years of experience",
+  title: "Shammi Parussella - AI & Full-Stack Engineer",
+  description: "Portfolio of Shammi Parussella - AI, Generative AI, Agentic AI, full-stack and cloud engineer",
   generator: "v0.app",
 }
 

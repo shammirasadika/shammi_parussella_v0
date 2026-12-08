@@ -25,10 +25,10 @@ export default function InteractiveDemosPage() {
     await new Promise(resolve => setTimeout(resolve, 2000))
     
     const responses: { [key: string]: string } = {
-      "experience": "I have 4+ years of professional experience in .NET development, working with C#, ASP.NET Core, and Azure at CONIFS Global. I've delivered 10+ enterprise solutions including ERP, Warehouse Management, and GIS/SIS systems. Currently pursuing a Master's in Artificial Intelligence at the University of Tasmania.",
-      "skills": "My technical skills include: .NET Core, C#, TypeScript, React, Next.js, Python, AI/ML, RAG systems, Vector databases, MCP Protocol, Prisma ORM, PostgreSQL, Azure, and Git.",
-      "education": "Master of Information Technology and Systems (Artificial Intelligence) at University of Tasmania (2024-2026, GPA: 6.75/7). Previously completed BSc (Hons) in Information Technology at SLIIT, Sri Lanka (2017-2021, GPA: 3.72/4).",
-      "projects": "Key projects include: Digital Twin RAG System with vector embeddings and 24/7 availability, Person Management System with OAuth authentication, Rolldice MCP Server implementation, and this professional portfolio with MCP integration.",
+      "experience": "I have 5+ years of professional experience in enterprise application development, .NET, full-stack engineering, and Azure. My recent role is Agentic AI Developer at Ausbiz Consulting, and I previously worked at CONIFS, Acentura, DMS, and Flexiv.",
+      "skills": "My skills include Generative AI, Agentic AI, RAG, LangChain, LangGraph, MCP, multi-agent orchestration, Python, FastAPI, .NET Core, React, Next.js, Azure, Docker, PostgreSQL, Redis, and ChromaDB.",
+      "education": "I am completing a Master of Science in Information Technology, specializing in Data Analytics and Artificial Intelligence, at the University of Tasmania (2024-2026). I hold a BSc in Information Technology from SLIIT (2016-2020).",
+      "projects": "Recent highlights include GetMee Chat AI Agent, an HITL and RAG conversational system; AgentFlow AI, an enterprise multi-agent workflow platform; and InventoLink, an inventory and Azure event-driven integration system.",
     }
     
     const lowerInput = digitalTwinInput.toLowerCase()

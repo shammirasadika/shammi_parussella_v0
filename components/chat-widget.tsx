@@ -8,8 +8,11 @@ import { MessageSquare, X, Send, Loader2, Sparkles } from "lucide-react"
 interface Message {
   role: "user" | "assistant"
   content: string
-  timestamp: Date
+  timestamp: string
 }
+
+const formatTime = (date: Date) =>
+  `${String(date.getHours()).padStart(2, "0")}:${String(date.getMinutes()).padStart(2, "0")}`
 
 export default function ChatWidget() {
   const [isOpen, setIsOpen] = useState(false)
@@ -17,7 +20,7 @@ export default function ChatWidget() {
     {
       role: "assistant",
       content: "Hi! I'm Shammi's AI Digital Twin powered by RAG. Ask me anything about his experience, skills, projects, or career!",
-      timestamp: new Date(),
+      timestamp: "",
     },
   ])
   const [input, setInput] = useState("")
@@ -44,7 +47,7 @@ export default function ChatWidget() {
     const userMessage: Message = {
       role: "user",
       content: input.trim(),
-      timestamp: new Date(),
+      timestamp: formatTime(new Date()),
     }
 
     setMessages((prev) => [...prev, userMessage])
@@ -71,7 +74,7 @@ export default function ChatWidget() {
       const assistantMessage: Message = {
         role: "assistant",
         content: data.response,
-        timestamp: new Date(),
+        timestamp: formatTime(new Date()),
       }
 
       setMessages((prev) => [...prev, assistantMessage])
@@ -80,7 +83,7 @@ export default function ChatWidget() {
       const errorMessage: Message = {
         role: "assistant",
         content: "Sorry, I'm experiencing technical difficulties. Please try again later.",
-        timestamp: new Date(),
+        timestamp: formatTime(new Date()),
       }
       setMessages((prev) => [...prev, errorMessage])
     } finally {
@@ -142,10 +145,7 @@ export default function ChatWidget() {
                 >
                   <p className="text-sm whitespace-pre-wrap leading-relaxed">{message.content}</p>
                   <p className={`text-[10px] mt-2 ${message.role === "user" ? "text-white/70" : "text-muted-foreground"}`}>
-                    {message.timestamp.toLocaleTimeString([], {
-                      hour: "2-digit",
-                      minute: "2-digit",
-                    })}
+                    {message.timestamp || "Now"}
                   </p>
                 </div>
               </div>

@@ -7,6 +7,39 @@ import { Button } from "@/components/ui/button"
 
 const projects = [
   {
+    title: "AI Chatbot System (GetMee Chat AI Agent)",
+    description:
+      "Technical lead for a conversational AI system with human escalation, RAG workflows, session management, and external service integration for context-aware, reliable responses.",
+    technologies: ["Python", "FastAPI", "React", "TypeScript", "ChromaDB", "Redis", "PostgreSQL", "Docker", "RAG", "Azure"],
+    period: "2026",
+    company: "AI Project",
+    category: "Professional",
+    liveUrl: "#",
+    githubUrl: "#",
+  },
+  {
+    title: "AgentFlow AI",
+    description:
+      "Enterprise agentic AI and workflow automation platform featuring multi-agent orchestration, hybrid RAG retrieval, MCP integrations, memory and state management, HITL workflows, guardrails, evaluation, and observability.",
+    technologies: ["Python", "FastAPI", "LangChain", "LangGraph", "Azure OpenAI", "MCP", "PostgreSQL", "Redis", "ChromaDB", "LangSmith", "RAGAS", "Docker"],
+    period: "2026",
+    company: "Caspersoft Australia Pty Ltd",
+    category: "Professional",
+    liveUrl: "#",
+    githubUrl: "#",
+  },
+  {
+    title: "InventoLink",
+    description:
+      "Inventory and integration system with .NET backend APIs, Azure Functions, Logic Apps, Event Grid, React Native features, and event-driven workflow automation.",
+    technologies: [".NET Core", "ASP.NET Core", "Azure SQL", "Azure Functions", "Logic Apps", "Event Grid", "React Native", "EF Core", "SQL Server", "Azure DevOps", "Docker", "Kubernetes"],
+    period: "2024",
+    company: "CONIFS Global",
+    category: "Professional",
+    liveUrl: "#",
+    githubUrl: "#",
+  },
+  {
     title: "Career Assistant AI",
     description:
       "AI-powered career guidance system using RAG (Retrieval-Augmented Generation) and LLM technologies. Provides personalized career recommendations, job matching, and professional development guidance through intelligent conversation.",
