@@ -22,17 +22,22 @@ const skillCategories = [
   {
     title: "Cloud & DevOps",
     color: "chart-4",
-    skills: ["Microsoft Azure", "Azure OpenAI", "AI Foundry", "AWS", "GCP", "Azure Functions", "Logic Apps", "Event Grid", "Docker", "Terraform", "Azure DevOps", "CI/CD", "GitHub", "Vercel"],
+    skills: ["Microsoft Azure", "Azure OpenAI", "AI Foundry", "AWS", "GCP", "Azure Functions", "Logic Apps", "Event Grid", "Azure Storage", "Azure Active Directory", "Google Cloud Identity", "Docker", "Terraform", "Azure DevOps", "CI/CD", "GitHub", "Vercel"],
   },
   {
     title: "Data & Databases",
     color: "chart-5",
-    skills: ["MS SQL Server", "PostgreSQL", "MongoDB", "MySQL", "Oracle", "Redis", "ChromaDB", "Vector Databases", "Embeddings", "Hybrid Search", "Query Optimization"],
+    skills: ["MS SQL Server", "MySQL", "PostgreSQL", "MongoDB", "Oracle", "T-SQL", "Azure SQL", "Neon DB", "Redis", "ChromaDB", "Vector Databases", "Embeddings", "Hybrid Search", "Query Optimization"],
   },
   {
     title: "Engineering Practices",
     color: "chart-2",
     skills: ["Clean Architecture", "SOLID", "TDD", "NUnit", "xUnit", "Agile", "System Design", "Code Reviews", "Technical Leadership", "Stakeholder Communication"],
+  },
+  {
+    title: "Additional Technologies",
+    color: "chart-2",
+    skills: ["Windows Service", "List & Label"],
   },
   {
     title: "Soft Skills",
